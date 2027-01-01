@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 150" width="400" height="150" role="img" aria-labelledby="t">
+<title id="t">iPhone2PC-Backup-Script: Copy iPhone photos to a PC and check that every file arrived. PowerShell.</title>
+<rect x=".5" y=".5" width="399" height="149" rx="10" fill="#282A36" stroke="#44475A"/>
+<g transform="translate(20 20)" fill="none" stroke="#F1FA8C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5M4 17v4h16v-4"/></g>
+<text x="56" y="39" fill="#F1FA8C" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="18" font-weight="600">iPhone2PC-Backup-Script</text>
+<text x="20" y="74" fill="#F8F8F2" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="16">Copy iPhone photos to a PC and</text>
+<text x="20" y="97" fill="#F8F8F2" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="16">check that every file arrived</text>
+<circle cx="25" cy="127" r="5" fill="#F1FA8C"/><text x="38" y="132" fill="#A9B2D6" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="14">PowerShell</text>
+</svg>

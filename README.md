@@ -1,31 +1,33 @@
-# Hi, I build tools I actually use 🛠️
+<p>
+<img src="assets/banner.svg" width="804" alt="A terminal. whoami prints localhost-anon. The motto is: I build tools I actually use.">
+</p>
 
-Self-hoster, automation addict, and AI-tooling tinkerer. Everything here started as
-a scratch for my own itch — then got cleaned up enough to share.
+I make tools for AI coding agents, self-hosted services and everyday automation.
+Each one started as a fix for my own problem, then got cleaned up enough to share.
 
-## What I work on
+## Projects
 
-- **AI agent tooling** — skills, harnesses, and CLIs that make coding agents
-  (Claude Code in particular) genuinely useful for real work
-- **Self-hosted infrastructure** — homelab services, voice-agent platforms,
-  document pipelines; if it can run on my own hardware, it does
-- **Practical automation** — small, zero-dependency tools that do one thing well
+<p>
+<a href="https://github.com/localhost-anon/central-brain"><img src="assets/card-central-brain.svg" width="400" alt="central-brain: durable memory and a work ledger for Claude Code sessions"></a>
+<a href="https://github.com/localhost-anon/adb-toolkit"><img src="assets/card-adb-toolkit.svg" width="400" alt="adb-toolkit: scripted ADB helpers and reversible Android debloat lists"></a>
+<a href="https://github.com/localhost-anon/BoboTV"><img src="assets/card-BoboTV.svg" width="400" alt="BoboTV: kids' video app with only parent-picked channels"></a>
+<a href="https://github.com/localhost-anon/claude-context-visualizer"><img src="assets/card-claude-context-visualizer.svg" width="400" alt="claude-context-visualizer: live view of what fills each Claude Code session's context"></a>
+<a href="https://github.com/localhost-anon/iPhone2PC-Backup-Script"><img src="assets/card-iPhone2PC-Backup-Script.svg" width="400" alt="iPhone2PC-Backup-Script: copy iPhone photos to a PC and check that every file arrived"></a>
+<a href="https://github.com/localhost-anon/laya-node-server"><img src="assets/card-laya-node-server.svg" width="400" alt="laya-node-server: offline Node.js server and playground for Laya typed decisions"></a>
+</p>
 
-## Highlights
+## How it fits together
 
-| Project | What it is |
-|---|---|
-| [claude-drawio-skill](https://github.com/localhost-anon/claude-drawio-skill) | Claude Code skill: natural language → professional draw.io diagrams. Zero-dependency Node.js — 11 diagram presets, codebase/IaC importers, 10k+ shapes, PNG/SVG/PDF export |
-| [iPhone2PC-Backup-Script](https://github.com/localhost-anon/iPhone2PC-Backup-Script) | PowerShell automation for iPhone → PC photo backups, no iTunes required |
+<p>
+<img src="assets/homelab.svg" width="804" alt="Map: tools built with Claude Code deploy to a homelab server, which serves a TV, phones, tablets and browsers.">
+</p>
 
-More on the way — I'm progressively open-sourcing the useful parts of my toolbox.
+<sub>The editable source is in [assets](assets).</sub>
 
 ## How I build
 
-- **Zero dependencies where possible** — stdlib first, vendored last, `npm install` never (when I can help it)
-- **Tests before ship** — if it isn't tested, it isn't done
-- **Docs that respect your time** — a README should get you running in one copy-paste
+- **Few dependencies.** Standard library first.
+- **Tests before release.** If it is not tested, it is not done.
+- **Short docs.** A README should get you running with one copy and paste.
 
----
-
-<sub>Anonymous by choice — the code speaks for itself.</sub>
+<sub>Anonymous by choice. The code speaks for itself.</sub>
