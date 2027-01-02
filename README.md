@@ -14,6 +14,8 @@ Each one started as a fix for my own problem, then got cleaned up enough to shar
 <a href="https://github.com/localhost-anon/claude-context-visualizer"><img src="assets/card-claude-context-visualizer.svg" width="400" alt="claude-context-visualizer: live view of what fills each Claude Code session's context"></a>
 <a href="https://github.com/localhost-anon/iPhone2PC-Backup-Script"><img src="assets/card-iPhone2PC-Backup-Script.svg" width="400" alt="iPhone2PC-Backup-Script: copy iPhone photos to a PC and check that every file arrived"></a>
 <a href="https://github.com/localhost-anon/laya-node-server"><img src="assets/card-laya-node-server.svg" width="400" alt="laya-node-server: offline Node.js server and playground for Laya typed decisions"></a>
+<a href="https://github.com/localhost-anon/ploon"><img src="assets/card-ploon.svg" width="400" alt="ploon: one TV app for Jellyfin, Silo, Plex and Emby, on Samsung and Android TV"></a>
+<a href="https://github.com/localhost-anon/claude-drawio-skill"><img src="assets/card-claude-drawio-skill.svg" width="400" alt="claude-drawio-skill: Claude Code skill that turns plain words into draw.io diagrams"></a>
 </p>
 
 ## How it fits together
