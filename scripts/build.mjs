@@ -88,6 +88,10 @@ const cards = [
     icon: '<path d="M12 3v12M7 10l5 5 5-5M4 17v4h16v-4"/>' },
   { id: 'laya-node-server', lang: 'JavaScript', color: 'pink', lines: ['Offline Node.js server and', 'playground for Laya typed decisions'],
     icon: '<rect x="3" y="3" width="18" height="7" rx="2"/><rect x="3" y="14" width="18" height="7" rx="2"/><path d="M7 6.5h.01M7 17.5h.01"/>' },
+  { id: 'ploon', lang: 'TypeScript', color: 'purple', lines: ['One TV app for Jellyfin, Silo, Plex', 'and Emby, on Samsung and Android TV'],
+    icon: '<rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8M10 8v5l4.5-2.5z"/>' },
+  { id: 'claude-drawio-skill', lang: 'JavaScript', color: 'orange', lines: ['Claude Code skill that turns plain', 'words into draw.io diagrams'],
+    icon: '<rect x="8" y="2" width="8" height="6" rx="1"/><rect x="2" y="16" width="8" height="6" rx="1"/><rect x="14" y="16" width="8" height="6" rx="1"/><path d="M12 8v4M6 16v-4h12v4"/>' },
 ];
 function card(p) {
   const a = c[p.color];
